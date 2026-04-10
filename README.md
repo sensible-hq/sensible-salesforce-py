@@ -20,13 +20,13 @@ The integration follows a three-step flow:
 
 ## Prerequisite: Add the 1003 document type in Sensible
 
-Take the following steps to add the pre-built 1003 document type to your Sensible account:
+Take the following steps to clone the pre-built 1003 document type into your Sensible account:
 
 1. Log in to [app.sensible.so](https://app.sensible.so).
-2. Click **Document Types** in the left sidebar.
-3. Click **Add document type**.
-4. Search for `uniform_residential_loan_applications` and select it.
-5. Click **Add** to add the pre-built document type to your account.
+2. Click the **Template Library** tab.
+3. Search for **uniform residential loan application**.
+4. Click the document type, then click **Clone to Account**.
+5. Test it on the **Extract** tab using `loan_sample.pdf` from this repo.
 
 The `uniform_residential_loan_applications` document type includes pre-built extraction configs that handle standard 1003 fields like borrower name, loan amount, loan type, property address, and income.
 
